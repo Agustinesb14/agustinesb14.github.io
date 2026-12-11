@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<!-- © 2026 necesitounaapp.es · Todos los derechos reservados. Diseño, código y contenido propio protegidos por la Ley de Propiedad Intelectual: queda prohibida su copia, reproducción o reutilización total o parcial sin autorización escrita. -->
+<html lang="es">
+<head>
+  <meta name="author" content="necesitounaapp.es">
+  <meta name="copyright" content="© 2026 necesitounaapp.es · Todos los derechos reservados">
+  <meta name="rights" content="© 2026 necesitounaapp.es · Todos los derechos reservados. Diseño, código y contenido propio protegidos por la Ley de Propiedad Intelectual: queda prohibida su copia, reproducción o reutilización total o parcial sin autorización escrita.">
+  <script>(()=>{const s=document.createElement('style');s.textContent='body{-webkit-user-select:none;user-select:none}input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:text}img,canvas,video{-webkit-user-drag:none}.nua-legal{margin-top:12px;font-size:12px;opacity:.6;line-height:1.5}';document.head.append(s);const no=e=>e.preventDefault();addEventListener('contextmenu',no);addEventListener('dragstart',e=>{if(e.target.closest?.('img,canvas,video,a'))no(e)});addEventListener('copy',e=>{if(!e.target.closest?.('input,textarea'))no(e)});addEventListener('keydown',e=>{const k=e.key.toLowerCase(),c=e.ctrlKey||e.metaKey;if(e.key==='F12'||(c&&['u','s','p'].includes(k))||(c&&e.shiftKey&&['i','j','c'].includes(k))||(e.metaKey&&e.altKey&&['i','j','c','u'].includes(k)))no(e)},true);addEventListener('DOMContentLoaded',()=>{const f=document.querySelector('.footer__legal');if(f){const p=document.createElement('p');p.className='nua-legal';p.textContent="© 2026 necesitounaapp.es · Todos los derechos reservados. Diseño, código y contenido propio protegidos por la Ley de Propiedad Intelectual: queda prohibida su copia, reproducción o reutilización total o parcial sin autorización escrita.";f.append(p)}});console.log('%c© 2026 necesitounaapp.es · Todos los derechos reservados','font:600 13px sans-serif')})()</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Estadio Francisco de la Hera · CD Extremadura · Almendralejo</title>
+  <meta name="description" content="El Estadio Francisco de la Hera de Almendralejo en 3D, con su forma real: elige tu butaca y mira el campo desde ella, saca tu entrada o tu abono del CD Extremadura y descubre los eventos del estadio.">
+  <meta name="theme-color" content="#0b0b1c">
+  <link rel="icon" type="image/png" href="/assets/11-estadio/club/escudo-128.png">
+  <link rel="preload" as="image" href="/assets/11-estadio/club/escudo-512.png">
+  <link rel="preload" as="image" href="/assets/11-estadio/photos/exterior-01.jpg">
+  <script type="module" crossorigin src="/assets/11-estadio-almendralejo-index-BV0oZLYS.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-Dl_DZoUm.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-cpU6L1Nz.js">
+  <link rel="modulepreload" crossorigin href="/assets/js-tLmJC0nA.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-SVwhoXpI.js">
+  <link rel="stylesheet" crossorigin href="/assets/vendor-C5f2D8mp.css">
+  <link rel="stylesheet" crossorigin href="/assets/js-BgfmviAt.css">
+  <link rel="stylesheet" crossorigin href="/assets/11-estadio-almendralejo-index-BHBPJzNL.css">
+</head>
+<body>
+  <canvas id="scene" class="scene" aria-hidden="true"></canvas>
+  <div class="scene-veil" aria-hidden="true"></div>
+
+  <header class="nav" aria-label="Navegación principal">
+    <a class="nav__brand" href="#inicio" data-cursor="Inicio" aria-label="CD Extremadura, ir al inicio">
+      <img src="/assets/11-estadio/club/escudo-128.png" alt="" width="40" height="40">
+      <span class="nav__name"><b>CD Extremadura</b><small>Francisco de la Hera</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a class="link-u" href="#estadio">El estadio</a>
+      <a class="link-u" href="#vestuario">Vestuario</a>
+      <a class="link-u" href="#asiento">Tu asiento</a>
+      <a class="link-u" href="#partido">Partidos</a>
+      <a class="link-u" href="#abonos">Abonos</a>
+      <a class="link-u" href="#eventos">Eventos</a>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__ticket" href="#partido" data-cursor="Entradas"><span data-icon="ticket"></span>Entradas</a>
+      <button class="menu-btn" id="menu-btn">Menú<span class="menu-btn__icon"><i></i><i></i></span></button>
+    </div>
+  </header>
+
+  <!-- Controles del modo libre y de la vista desde el asiento (aparecen sobre el 3D) -->
+  <div class="mode-ui" id="mode-ui" aria-hidden="true">
+    <div class="mode-ui__top">
+      <button class="mode-ui__back btn btn--small btn--ghost" id="mode-exit" data-label="Volver a la web" data-cursor="Volver"><span data-icon="back"></span></button>
+      <div class="mode-ui__title"><span class="eyebrow" id="mode-eyebrow">Modo libre</span><strong id="mode-title">Francisco de la Hera</strong></div>
+      <div class="segmented" role="radiogroup" aria-label="Hora del día" id="mood-switch">
+        <button role="radio" data-mood="dia" aria-checked="false"><span data-icon="sun"></span>Día</button>
+        <button role="radio" data-mood="atardecer" aria-checked="true"><span data-icon="dusk"></span>Atardecer</button>
+        <button role="radio" data-mood="noche" aria-checked="false"><span data-icon="moon"></span>Noche</button>
+      </div>
+    </div>
+    <div class="mode-ui__bottom">
+      <div class="view-bar" id="view-bar" role="toolbar" aria-label="Vistas del estadio"></div>
+      <div class="seat-bar" id="seat-bar" hidden>
+        <button class="btn btn--small btn--ghost" data-seat="row:-1" data-cursor="Bajar">Fila −1</button>
+        <span class="seat-bar__label" id="seat-label">Fila 10 · Asiento 120</span>
+        <button class="btn btn--small btn--ghost" data-seat="row:1" data-cursor="Subir">Fila +1</button>
+        <button class="btn btn--small" data-seat="buy" data-cursor="Comprar" id="seat-buy">Quiero este asiento</button>
+      </div>
+      <p class="mode-ui__hint" id="mode-hint">Arrastra para girar · rueda o pellizca para acercarte</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ ENTRADA ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <p class="eyebrow hero__eyebrow"><span>Almendralejo</span><span>Tierra de Barros</span><span>Desde 1951</span></p>
+        <h1 class="hero__title" id="hero-title"><span class="hero__line">Francisco</span><span class="hero__line hero__line--accent">de la Hera</span></h1>
+        <p class="hero__lead">La casa del CD Extremadura, con su forma real: medida con el láser del IGN y levantada butaca a butaca. Gírala, entra, siéntate donde quieras.</p>
+        <div class="hero__ctas">
+          <a class="btn" href="#asiento" data-label="Elige tu asiento" data-magnetic="0.3" data-cursor="Vamos"></a>
+          <button class="btn btn--ghost" data-explore data-label="Explorar en 3D" data-cursor="Entrar"><span data-icon="orbit"></span></button>
+        </div>
+      </div>
+      <a class="match-pill" href="#partido" data-cursor="Ver partido" aria-label="Próximo partido">
+        <span class="match-pill__live"><i></i>Próximo partido</span>
+        <span class="match-pill__teams"><b>CD Extremadura</b> <em>vs</em> <b>Arenas Club</b></span>
+        <span class="match-pill__date" id="pill-date">Dom 13 dic · J16</span>
+        <span class="match-pill__count" id="pill-count">Faltan 4 días</span>
+      </a>
+      <div class="hero__scroll" aria-hidden="true"><span>Baja</span><i></i></div>
+    </section>
+
+    <!-- ============ EL ESTADIO: RECORRIDO POR CAPÍTULOS ============ -->
+    <section class="story" id="estadio" aria-label="El estadio por dentro">
+      <article class="chapter" data-shot="barrio">
+        <div class="chapter__card">
+          <span class="chapter__n">01</span>
+          <p class="eyebrow">Calle Badajoz, 3</p>
+          <h2 class="chapter__title">En el corazón de Almendralejo</h2>
+          <p>Entre las bodegas de Tierra de Barros y la barriada de La Paz. Lo que ves alrededor es la ciudad real: foto aérea del IGN de 2025 y cada edificio de Catastro con la altura que midió el láser.</p>
+        </div>
+      </article>
+      <article class="chapter chapter--right" data-shot="norte">
+        <div class="chapter__card">
+          <span class="chapter__n">02</span>
+          <p class="eyebrow">Fondo Norte</p>
+          <h2 class="chapter__title">El nombre, escrito con butacas</h2>
+          <p>22 filas de granate y un «EXT» blanco que se lee desde el avión. Arriba, el videomarcador.</p>
+          <ul class="chapter__facts"><li><b data-count="22">0</b> filas</li><li><b><span data-count="11">0</span> m</b> de altura</li></ul>
+        </div>
+      </article>
+      <article class="chapter" data-shot="sur">
+        <div class="chapter__card">
+          <span class="chapter__n">03</span>
+          <p class="eyebrow">Fondo Sur</p>
+          <h2 class="chapter__title">1924</h2>
+          <p>El año en que nació el fútbol azulgrana en Almendralejo, escrito en butacas blancas sobre el granate.</p>
+        </div>
+      </article>
+      <article class="chapter chapter--right" data-shot="tribuna">
+        <div class="chapter__card">
+          <span class="chapter__n">04</span>
+          <p class="eyebrow">Tribuna</p>
+          <h2 class="chapter__title">Cubierta, palco y banquillos</h2>
+          <p>Veinte filas bajo una cubierta en voladizo de cerchas rojas que sube hasta los 12,6 m. Los banquillos, a tus pies.</p>
+          <ul class="chapter__facts"><li><b data-count="20">0</b> filas</li><li><b><span data-count="110">0</span> m</b> de largo</li></ul>
+        </div>
+      </article>
+      <article class="chapter" data-shot="preferencia">
+        <div class="chapter__card">
+          <span class="chapter__n">05</span>
+          <p class="eyebrow">Preferencia</p>
+          <h2 class="chapter__title">Aquí se canta los 90 minutos</h2>
+          <p>La grada de animación de las peñas, pegada a la calle. Por fuera, el bloque azul con los pilares granate que conoce todo Almendralejo.</p>
+        </div>
+      </article>
+      <article class="chapter chapter--right" data-shot="torres">
+        <div class="chapter__card">
+          <span class="chapter__n">06</span>
+          <p class="eyebrow">Cuatro torres de luz</p>
+          <h2 class="chapter__title">Y una tiene inquilinas</h2>
+          <p>Celosía roja y blanca en cada esquina. En una de ellas anidan las cigüeñas, como en medio Extremadura.</p>
+        </div>
+      </article>
+      <article class="chapter chapter--center" data-shot="aforo">
+        <div class="chapter__card chapter__card--big">
+          <p class="eyebrow">Aforo</p>
+          <p class="chapter__mega"><b data-count="11580">0</b></p>
+          <p>localidades sentadas desde la reconstrucción de 1996.</p>
+          <button class="btn" data-explore data-label="Gíralo tú" data-cursor="Entrar"><span data-icon="orbit"></span></button>
+        </div>
+      </article>
+      <article class="chapter chapter--right" data-shot="vestuario" id="vestuario">
+        <div class="chapter__card">
+          <span class="chapter__n">07</span>
+          <p class="eyebrow">Bajo la Tribuna</p>
+          <h2 class="chapter__title">Y ahora, al vestuario</h2>
+          <p>Entre los dos banquillos baja el túnel por el que salen los jugadores. Al fondo, la puerta del vestuario: dentro esperan las camisetas de la temporada en 3D y la tuya, con tu nombre y tu dorsal.</p>
+          <a class="btn" data-vestuario data-label="Entra al vestuario" data-cursor="Entrar"></a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ TU ASIENTO ============ -->
+    <section class="section seats" id="asiento" aria-labelledby="seats-title">
+      <div class="container seats__grid">
+        <div class="seats__intro">
+          <p class="eyebrow">Tu asiento</p>
+          <h2 class="h-xl display" id="seats-title" data-reveal="rise">Mira el campo<br>antes de comprar</h2>
+          <p class="lead">Pasa por encima de un sector para ver su precio. Púlsalo y la cámara vuela hasta una butaca de verdad: lo que ves es lo que verás el domingo.</p>
+          <ul class="seats__legend" id="seats-legend"></ul>
+        </div>
+        <figure class="plan" id="plan" aria-label="Plano de sectores del estadio">
+          <svg class="plan__svg" id="plan-svg" viewBox="-82 -62 164 124" role="img" aria-label="Plano del Francisco de la Hera"></svg>
+          <figcaption class="plan__tip" id="plan-tip" aria-live="polite"></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMO PARTIDO ============ -->
+    <section class="section match" id="partido" aria-labelledby="match-title">
+      <div class="container">
+        <div class="match__card" id="match-card">
+          <div class="match__head">
+            <p class="eyebrow">Primera Federación · Jornada 16</p>
+            <p class="match__when" id="match-when">Domingo 13 de diciembre · hora por confirmar</p>
+          </div>
+          <div class="match__teams">
+            <div class="team team--home"><img src="/assets/11-estadio/club/escudo-512.png" alt="Escudo del CD Extremadura" width="150" height="150"><h2 id="match-title">CD Extremadura</h2></div>
+            <div class="match__vs"><span class="match__countdown" id="countdown" aria-live="off"></span><small>para el partido</small></div>
+            <div class="team team--away"><span class="team__crest team__crest--generic" aria-hidden="true">AC</span><h2>Arenas Club</h2><small>Getxo</small></div>
+          </div>
+          <div class="tickets" id="tickets"></div>
+        </div>
+        <div class="fixtures">
+          <div class="fixtures__head">
+            <h3 class="h-m display">Temporada 2026/27</h3>
+            <div class="segmented segmented--small" role="tablist" aria-label="Filtrar partidos" id="fixture-filter">
+              <button role="tab" aria-selected="true" data-filter="casa">En el Francisco de la Hera</button>
+              <button role="tab" aria-selected="false" data-filter="todos">Todos</button>
+            </div>
+          </div>
+          <ol class="fixtures__list" id="fixtures"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABONOS ============ -->
+    <section class="section abonos" id="abonos" aria-labelledby="abonos-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Campaña de abonos 2026/27</p>
+          <h2 class="h-xl display abonos__title" id="abonos-title" data-reveal="rise"><span>Next</span> <em>level</em></h2>
+          <p class="lead">El siguiente nivel no es la meta ni el camino: es la compañía. Precios de la campaña oficial; donde el club no publicó cifra, la marcamos como orientativa.</p>
+        </div>
+        <div class="abonos__grid" id="abonos-grid"></div>
+        <ul class="abonos__facts" id="abonos-facts"></ul>
+      </div>
+    </section>
+
+    <!-- ============ EVENTOS ============ -->
+    <section class="events" id="eventos" aria-labelledby="events-title">
+      <div class="events__stage">
+        <div class="container events__inner">
+          <p class="eyebrow">Más que fútbol</p>
+          <h2 class="h-xl display" id="events-title" data-reveal="rise">El estadio,<br>en modo concierto</h2>
+          <p class="lead">El mismo césped, cubierto con suelo técnico y un escenario en el Fondo Sur. Cambia de modo y mira cómo se transforma.</p>
+          <div class="segmented" role="radiogroup" aria-label="Modo del estadio" id="venue-switch">
+            <button role="radio" data-venue="partido" aria-checked="true"><span data-icon="ball"></span>Partido</button>
+            <button role="radio" data-venue="concierto" aria-checked="false"><span data-icon="music"></span>Concierto</button>
+          </div>
+        </div>
+      </div>
+      <div class="section events__list">
+        <div class="container">
+          <div class="nights">
+            <h3 class="h-m display">Noches grandes en el Francisco de la Hera</h3>
+            <ol class="nights__list" id="nights"></ol>
+          </div>
+          <form class="event-form" data-demo-form aria-label="Solicitar el estadio para un evento">
+            <h3 class="h-m display">¿Tu evento aquí?</h3>
+            <p class="muted">Conciertos, partidos benéficos, finales, rodajes o eventos de empresa.</p>
+            <label>Tipo de evento<select name="tipo"><option>Concierto</option><option>Partido o torneo</option><option>Evento de empresa</option><option>Rodaje o grabación</option></select></label>
+            <label>Fecha aproximada<input type="month" name="fecha" value="2027-06"></label>
+            <label>Asistentes previstos<input type="range" name="aforo" min="500" max="11580" step="500" value="6000" data-out="aforo-out"><output id="aforo-out">6.000</output></label>
+            <button class="btn" type="submit" data-label="Pedir disponibilidad"></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HISTORIA ============ -->
+    <section class="section history" id="historia" aria-labelledby="history-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Historia</p>
+          <h2 class="h-xl display" id="history-title" data-reveal="rise">Un siglo de fútbol<br>en la calle Badajoz</h2>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+        <div class="murals">
+          <div class="murals__head">
+            <h3 class="h-l display">La grada también se pinta</h3>
+            <p class="muted">Los murales del muro de bloque azul de la calle, bajo las gradas. Fotos reales del estadio.</p>
+          </div>
+          <div class="murals__grid">
+            <figure class="mural" data-tilt="3"><img src="/assets/11-estadio/photos/murales-01.jpg" alt="Mural de un jugador besando el escudo junto al rótulo Extremadura, pintado en el muro azul del estadio" loading="lazy" width="1600" height="1200"></figure>
+            <figure class="mural" data-tilt="3"><img src="/assets/11-estadio/photos/murales-02.jpg" alt="Mural de dos jugadores azulgrana celebrando un gol, con el dorsal 14" loading="lazy" width="1600" height="1200"></figure>
+            <figure class="mural" data-tilt="3"><img src="/assets/11-estadio/photos/murales-04.jpg" alt="Mural de un jugador con el dorsal 19 disparando a puerta" loading="lazy" width="1600" height="1200"></figure>
+          </div>
+          <p class="murals__credit">Fotos: Gonzalo 11789 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLANTILLA ============ -->
+    <section class="section squad" id="plantilla" aria-labelledby="squad-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div><p class="eyebrow">Plantilla 2026/27</p><h2 class="h-xl display" id="squad-title" data-reveal="rise">Los de casa</h2></div>
+          <p class="lead">Entrenador: <b id="coach"></b>. Dorsales publicados por el club.</p>
+        </div>
+        <div class="squad__groups" id="squad"></div>
+      </div>
+    </section>
+
+    <!-- ============ CÓMO LLEGAR + TIENDA ============ -->
+    <section class="section visit" id="llegar" aria-labelledby="visit-title">
+      <div class="container visit__grid">
+        <div>
+          <p class="eyebrow">Cómo llegar</p>
+          <h2 class="h-xl display" id="visit-title" data-reveal="rise">Calle Badajoz, 3</h2>
+          <p class="lead">06200 Almendralejo (Badajoz). A unos diez minutos andando de la Plaza de España.</p>
+          <ul class="visit__list">
+            <li><span data-icon="walk"></span><div><b>Andando</b><p>Desde la Plaza de España, unos 650 m en línea recta hacia el oeste.</p></div></li>
+            <li><span data-icon="car"></span><div><b>En coche</b><p>Salida de Almendralejo en la A-66. En días de partido, aparca en las calles de alrededor.</p></div></li>
+            <li><span data-icon="access"></span><div><b>Movilidad reducida</b><p>Plazas de aparcamiento reservadas en las calles cercanas. Avísanos al comprar la entrada.</p></div></li>
+          </ul>
+          <a class="btn btn--ghost" href="https://www.openstreetmap.org/?mlat=38.68438&mlon=-6.41468#map=17/38.68438/-6.41468" target="_blank" rel="noopener" data-label="Abrir en el mapa"></a>
+        </div>
+        <figure class="visit__map" id="map" aria-label="Mapa del entorno del estadio"></figure>
+      </div>
+      <div class="container shop" id="tienda">
+        <figure class="shop__photo">
+          <img src="/assets/11-estadio/photos/tienda.jpg" alt="Escaparate de la tienda oficial del CD Extremadura en el estadio" loading="lazy" width="1400" height="1050">
+          <figcaption>Foto: Gonzalo 11789 · <a href="https://commons.wikimedia.org/wiki/File:Tienda_del_Club_Deportivo_Extremadura.jpg" target="_blank" rel="noopener">CC BY 4.0</a></figcaption>
+        </figure>
+        <div class="shop__text">
+          <p class="eyebrow">Tienda oficial</p>
+          <h3 class="h-l display">La camiseta se compra en casa</h3>
+          <p class="muted">En el propio estadio, a pie de calle: la equipación de la temporada, la de portero, chándal, bufandas y regalos del club. Y desde casa, en el vestuario virtual: las camisetas en 3D y la tuya personalizada.</p>
+          <a class="btn" data-vestuario data-label="Entra al vestuario virtual" data-cursor="Entrar"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PREGUNTAS ============ -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-section__grid">
+        <div><p class="eyebrow">Dudas</p><h2 class="h-xl display" id="faq-title" data-reveal="rise">Antes del partido</h2></div>
+        <div class="faq" id="faq-list"></div>
+      </div>
+    </section>
+
+    <div id="closing-slot"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__club">
+        <img src="/assets/11-estadio/club/escudo-128.png" alt="" width="56" height="56">
+        <p><b>CD Extremadura SAD</b><br>Estadio Francisco de la Hera<br>Calle Badajoz, 3 · 06200 Almendralejo</p>
+      </div>
+      <nav aria-label="Pie"><h4>Club</h4><a class="link-u" href="#estadio">El estadio</a><a class="link-u" href="#historia">Historia</a><a class="link-u" href="#plantilla">Plantilla</a><a class="link-u" href="#tienda">Tienda</a><a class="link-u" data-vestuario>Vestuario virtual</a></nav>
+      <nav aria-label="Aficionado"><h4>Aficionado</h4><a class="link-u" href="#partido">Entradas</a><a class="link-u" href="#abonos">Abonos</a><a class="link-u" href="#asiento">Tu asiento</a><a class="link-u" href="#faq">Preguntas</a></nav>
+      <nav aria-label="Estadio"><h4>Estadio</h4><a class="link-u" href="#eventos">Eventos</a><a class="link-u" href="#llegar">Cómo llegar</a><a class="link-u" href="https://cdextremadura.es" target="_blank" rel="noopener">Web oficial del club</a></nav>
+    </div>
+    <div class="container footer__legal">
+      <p>Web de demostración diseñada y desarrollada por <a href="https://necesitounaapp.es" target="_blank" rel="noopener">necesitounaapp.es</a> para el CD Extremadura, que ha autorizado el uso de su escudo y su marca. Las compras y reservas de esta demo no son reales; los precios sin publicar por el club se marcan como orientativos.</p>
+      <p class="footer__credits" id="credits">Ortofoto PNOA 2025 y alturas PNOA-LiDAR © <a href="https://www.ign.es" target="_blank" rel="noopener">Instituto Geográfico Nacional</a> (CC BY 4.0) · Edificios: <a href="https://www.catastro.hacienda.gob.es" target="_blank" rel="noopener">Dirección General del Catastro</a> · Contorno del estadio y mapa © colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (ODbL) · Teselas OpenFreeMap · Cielos y texturas <a href="https://polyhaven.com" target="_blank" rel="noopener">Poly Haven</a> (CC0) · Foto de la tienda: Gonzalo 11789 (CC BY 4.0) · Calendario y plantilla: cdextremadura.es.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

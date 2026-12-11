@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<!-- © 2026 necesitounaapp.es · Todos los derechos reservados. Diseño, código y contenido propio protegidos por la Ley de Propiedad Intelectual: queda prohibida su copia, reproducción o reutilización total o parcial sin autorización escrita. -->
+<html lang="es">
+<head>
+  <meta name="author" content="necesitounaapp.es">
+  <meta name="copyright" content="© 2026 necesitounaapp.es · Todos los derechos reservados">
+  <meta name="rights" content="© 2026 necesitounaapp.es · Todos los derechos reservados. Diseño, código y contenido propio protegidos por la Ley de Propiedad Intelectual: queda prohibida su copia, reproducción o reutilización total o parcial sin autorización escrita.">
+  <script>(()=>{const s=document.createElement('style');s.textContent='body{-webkit-user-select:none;user-select:none}input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:text}img,canvas,video{-webkit-user-drag:none}.nua-legal{margin-top:12px;font-size:12px;opacity:.6;line-height:1.5}';document.head.append(s);const no=e=>e.preventDefault();addEventListener('contextmenu',no);addEventListener('dragstart',e=>{if(e.target.closest?.('img,canvas,video,a'))no(e)});addEventListener('copy',e=>{if(!e.target.closest?.('input,textarea'))no(e)});addEventListener('keydown',e=>{const k=e.key.toLowerCase(),c=e.ctrlKey||e.metaKey;if(e.key==='F12'||(c&&['u','s','p'].includes(k))||(c&&e.shiftKey&&['i','j','c'].includes(k))||(e.metaKey&&e.altKey&&['i','j','c','u'].includes(k)))no(e)},true);addEventListener('DOMContentLoaded',()=>{const f=document.querySelector('.footer__legal');if(f){const p=document.createElement('p');p.className='nua-legal';p.textContent="© 2026 necesitounaapp.es · Todos los derechos reservados. Diseño, código y contenido propio protegidos por la Ley de Propiedad Intelectual: queda prohibida su copia, reproducción o reutilización total o parcial sin autorización escrita.";f.append(p)}});console.log('%c© 2026 necesitounaapp.es · Todos los derechos reservados','font:600 13px sans-serif')})()</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tu Marca GT R · Configurador 3D — concepto de necesitounaapp.es</title>
+  <meta name="description" content="Concepto de diseño: configurador 3D de un gran turismo ficticio con interior, sonido real del motor y Launch Control. Creado por necesitounaapp.es.">
+  <meta name="theme-color" content="#060607">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060607'/%3E%3Cpath d='M4 21c3-1 4-5 7-7.5S17 10 20.5 11s6 4.5 7.5 7.5c.3 1 .2 2-.6 2.5H4z' fill='none' stroke='%23f3f1ec' stroke-width='1.8' stroke-linejoin='round'/%3E%3Ccircle cx='9.5' cy='21.5' r='2.4' fill='%23d5001c'/%3E%3Ccircle cx='23' cy='21.5' r='2.4' fill='%23d5001c'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="/assets/03-coche-index-BvPNHgBc.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-Dl_DZoUm.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-cpU6L1Nz.js">
+  <link rel="modulepreload" crossorigin href="/assets/js-tLmJC0nA.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-SVwhoXpI.js">
+  <link rel="stylesheet" crossorigin href="/assets/vendor-C5f2D8mp.css">
+  <link rel="stylesheet" crossorigin href="/assets/js-BgfmviAt.css">
+  <link rel="stylesheet" crossorigin href="/assets/styles-B0cbZutV.css">
+</head>
+<body>
+  <canvas id="gl" class="gl" aria-hidden="true"></canvas>
+  <div class="gl-veil" aria-hidden="true"></div>
+  <div class="hud-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <header class="nav">
+    <a href="#inicio" class="wordmark" aria-label="Tu Marca, volver al inicio" data-cursor="Inicio">
+      <span class="wordmark__text">TU MARCA</span>
+      <span class="wordmark__sub" aria-hidden="true">GT R · concepto</span>
+    </a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a class="link-u" href="#configurador">Configura</a>
+      <a class="link-u" href="#motor">Motor</a>
+      <a class="link-u" href="#interior">Interior</a>
+      <a class="link-u" href="#salida">Launch Control</a>
+      <a class="link-u" href="#historia">Historia</a>
+      <a class="link-u" href="#concesionarios">Centros</a>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--small nav__cta" href="#prueba" data-magnetic="0.3" data-label="Prueba de conducción"></a>
+      <button class="menu-btn" id="menu-btn" aria-label="Abrir menú">Menú<span class="menu-btn__icon"><i></i><i></i></span></button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ HERO ============ -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow hero__eyebrow"><span>GT R · Seis cilindros biturbo · Estudio 01</span></p>
+        <h1 class="hero__title" id="hero-title">Una sola línea<br><em>pulida a mano.</em></h1>
+        <p class="lead hero__lead">Capó largo, cabina retrasada, seis cilindros biturbo y 650 CV repartidos entre las cuatro ruedas. Ilumínalo, configúralo y suéltalo.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#configurador" data-magnetic data-label="Configúralo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v4M12 16v4M4 12h4M16 12h4"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#motor" data-magnetic data-label="Arrancar motor" data-start-engine>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg>
+          </a>
+        </div>
+      </div>
+      <ul class="hero__specs" aria-label="Cifras clave orientativas">
+        <li><b>650</b><span>CV</span></li>
+        <li><b>2,7</b><span>s · 0-100</span></li>
+        <li><b>330</b><span>km/h</span></li>
+        <li class="hero__specs-note">Cifras orientativas</li>
+      </ul>
+      <p class="hero__giant" aria-hidden="true">GT</p>
+      <div class="hero__scroll" aria-hidden="true"><span>Haz scroll</span><i></i></div>
+    </section>
+
+    <!-- ============ DISEÑO ============ -->
+    <section id="diseno" class="section chapter chapter--right" aria-labelledby="diseno-title">
+      <div class="chapter__box">
+        <p class="eyebrow"><span class="chapter__num">01</span>Diseño</p>
+        <h2 class="display h-l chapter__title" id="diseno-title" data-reveal="rise">La línea<br>que no se toca.</h2>
+        <p class="lead" data-reveal="fade">Del techo a la cola de pato cae una sola curva, la del primer boceto. Cuatro años de arcilla, túnel de viento y pruebas después, todo ha cambiado a su alrededor menos ella.</p>
+        <ul class="facts" data-reveal="stagger">
+          <li><b data-count="4725" data-suffix=" mm"></b><span>de largo</span></li>
+          <li><b data-count="1990" data-suffix=" mm"></b><span>de ancho</span></li>
+          <li><b data-count="1355" data-suffix=" mm"></b><span>de alto</span></li>
+        </ul>
+        <p class="demo-tag">Cifras orientativas</p>
+      </div>
+    </section>
+
+    <!-- ============ CONFIGURADOR ============ -->
+    <section id="configurador" class="configurator" aria-labelledby="config-title">
+      <div class="configurator__stage" data-cursor="drag:Arrastra" aria-label="Vista del coche: arrastra para girarlo" role="img"></div>
+      <div class="configurator__panel">
+        <p class="eyebrow"><span class="chapter__num">02</span>Configurador</p>
+        <h2 class="display h-m" id="config-title">Hazlo tuyo.</h2>
+        <div class="config-tabs" role="tablist" aria-label="Partes del coche"></div>
+        <div class="config-options" role="tabpanel" aria-live="polite"></div>
+        <div class="config-summary">
+          <div>
+            <small>Tu GT R · precio de demo</small>
+            <strong class="config-price">278.000 €</strong>
+            <code class="config-code" title="Código de tu configuración">GTR-GT-PS-PC-NG</code>
+          </div>
+          <div class="config-summary__actions">
+            <button class="icon-btn" data-reset-view aria-label="Restablecer la vista de cámara" data-cursor="Reset">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg>
+            </button>
+            <button class="btn btn--small" data-reserve-config data-magnetic="0.3" data-label="Reservar este"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ A MEDIDA ============ -->
+    <section id="medida" class="section bespoke" aria-labelledby="medida-title">
+      <div class="container bespoke__grid">
+        <div class="bespoke__copy">
+          <p class="eyebrow"><span class="chapter__num">03</span>A medida</p>
+          <h2 class="display h-l" id="medida-title" data-reveal="rise">Cuatro puntos<br>de partida.</h2>
+          <p class="lead" data-reveal="fade">Combinaciones que firma nuestro taller de personalización. Elige una y mírala sobre el coche: luego la terminas tú, pieza a pieza.</p>
+          <div class="programs" data-programs role="list"></div>
+        </div>
+        <aside class="atelier card-glass" data-reveal="fade" aria-label="Muestrario de materiales">
+          <p class="atelier__title">Muestrario de materiales</p>
+          <ul class="atelier__swatches">
+            <li><span class="mat mat--carbon"></span><b>Fibra de carbono</b><small>Sarga, barniz satinado</small></li>
+            <li><span class="mat mat--racetex"></span><b>Microfibra</b><small>Volante y techo</small></li>
+            <li><span class="mat mat--leather"></span><b>Piel lisa</b><small>Costura a juego</small></li>
+            <li><span class="mat mat--alu"></span><b>Aluminio cepillado</b><small>Levas y molduras</small></li>
+          </ul>
+          <ol class="atelier__steps">
+            <li><b>01</b>Cita con un asesor</li><li><b>02</b>Muestras en mano</li><li><b>03</b>Render de tu coche</li><li><b>04</b>Entrega en el centro</li>
+          </ol>
+          <button class="btn btn--ghost" data-atelier-cta data-label="Pedir cita de personalización"></button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ MOTOR ============ -->
+    <section id="motor" class="section chapter chapter--left engine" aria-labelledby="motor-title">
+      <div class="chapter__box">
+        <p class="eyebrow"><span class="chapter__num">04</span>Motor</p>
+        <h2 class="display h-l chapter__title" id="motor-title" data-reveal="rise">Despiértalo.</h2>
+        <p class="lead" data-reveal="fade">Pulsa el botón: el motor de arranque gira, el seis cilindros prende con un tirón de vueltas y se asienta al ralentí. Después mantén «Acelerar» y escucha cómo sube.</p>
+        <div class="engine__controls">
+          <button class="start-btn" data-engine-toggle aria-pressed="false" data-cursor="Arrancar">
+            <span class="start-btn__ring" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg>
+            <span class="start-btn__label">Arrancar<br>motor</span>
+          </button>
+          <div class="tacho" aria-hidden="true">
+            <svg viewBox="0 0 200 120">
+              <path class="tacho__track" d="M20 110 A80 80 0 0 1 180 110"/>
+              <path class="tacho__red" d="M164.7 63 A80 80 0 0 1 180 110"/>
+              <path class="tacho__fill" d="M20 110 A80 80 0 0 1 180 110"/>
+              <g class="tacho__ticks"></g>
+            </svg>
+            <div class="tacho__read"><b class="tacho__rpm">0</b><span>rpm</span></div>
+          </div>
+          <button class="rev-btn" data-rev disabled data-cursor="Mantén" aria-label="Mantén pulsado para acelerar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10l-1.5-14h-7z"/><path d="M9.5 10h5M9 14h6"/></svg>
+            <span>Acelerar</span>
+          </button>
+        </div>
+        <p class="engine__sound-note"><span class="dot"></span><span data-sound-note>Al arrancar se activa el sonido: sube el volumen para oír el motor.</span></p>
+      </div>
+      <ul class="engine__specs" data-reveal="stagger" aria-label="Datos del motor (orientativos)">
+        <li><b data-count="3745" data-suffix=" cc"></b><span>Seis cilindros biturbo</span></li>
+        <li><b data-count="650" data-suffix=" CV"></b><span>a 6.750 rpm</span></li>
+        <li><b data-count="800" data-suffix=" Nm"></b><span>de 2.500 a 4.000 rpm</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ DETALLES / HOTSPOTS ============ -->
+    <section id="detalles" class="section chapter chapter--top details" aria-labelledby="detalles-title">
+      <div class="chapter__box chapter__box--wide">
+        <p class="eyebrow"><span class="chapter__num">05</span>Detalles</p>
+        <h2 class="display h-l chapter__title" id="detalles-title" data-reveal="rise">Cada pieza<br>tiene un porqué.</h2>
+        <p class="lead" data-reveal="fade">Pulsa los puntos sobre el coche para acercarte.</p>
+      </div>
+    </section>
+
+    <!-- ============ INTERIOR ============ -->
+    <section id="interior" class="section chapter chapter--right interior" aria-labelledby="interior-title">
+      <div class="interior__look" data-cursor="drag:Mira" aria-label="Arrastra para mirar alrededor del habitáculo" role="img"></div>
+      <div class="chapter__box">
+        <p class="eyebrow"><span class="chapter__num">06</span>Interior</p>
+        <h2 class="display h-l chapter__title" id="interior-title" data-reveal="rise">Siéntate.</h2>
+        <p class="lead" data-reveal="fade">La puerta se abre y la cámara se sienta al volante: cuadro digital detrás del volante, piel en cada superficie y todo a un palmo de la mano. Arrastra para mirar alrededor.</p>
+        <div class="interior__swatches" aria-label="Tapicería"></div>
+      </div>
+    </section>
+
+    <!-- ============ LAUNCH CONTROL ============ -->
+    <section id="salida" class="section chapter chapter--left launch" aria-labelledby="salida-title">
+      <div class="chapter__box">
+        <p class="eyebrow"><span class="chapter__num">07</span>Salida</p>
+        <h2 class="display h-l chapter__title" id="salida-title" data-reveal="rise">Launch<br>Control.</h2>
+        <p class="lead" data-reveal="fade">Mantén el botón para armar la salida. Suelta y mira el marcador. Con sonido, mucho mejor.</p>
+        <div class="launch__hud">
+          <button class="launch-btn" data-launch data-cursor="Mantén" aria-label="Mantén pulsado para armar el control de salida y suelta para salir">
+            <svg class="launch-btn__ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" class="launch-btn__track"/><circle cx="50" cy="50" r="46" class="launch-btn__fill" data-launch-ring/></svg>
+            <span class="launch-btn__core"><b>LC</b><small data-launch-status>Mantén para armar</small></span>
+          </button>
+          <div class="launch__read" aria-live="off">
+            <p class="launch__speed"><b data-speed>0</b><span>km/h</span></p>
+            <dl class="launch__meta">
+              <div><dt>Marcha</dt><dd data-gear>—</dd></div>
+              <div><dt>Tiempo</dt><dd data-time>0,0 s</dd></div>
+              <div class="launch__mark" data-mark="100"><dt>0-100</dt><dd><b>—</b></dd></div>
+              <div class="launch__mark" data-mark="200"><dt>0-200</dt><dd><b>—</b></dd></div>
+            </dl>
+          </div>
+        </div>
+        <p class="demo-tag">Simulación con cifras orientativas</p>
+      </div>
+    </section>
+
+    <!-- ============ PRESTACIONES ============ -->
+    <section id="prestaciones" class="section specs" aria-labelledby="specs-title">
+      <div class="container">
+        <p class="eyebrow"><span class="chapter__num">08</span>Prestaciones</p>
+        <h2 class="display h-xl specs__title" id="specs-title" data-reveal="rise">Números<br>que se sienten.</h2>
+        <div class="specs__grid" data-reveal="stagger">
+          <article class="spec-card" data-tilt="8"><b data-count="2.7" data-decimals="1" data-suffix=" s"></b><span>0 a 100 km/h</span><i class="spec-card__bar" style="--v:.92"></i></article>
+          <article class="spec-card" data-tilt="8"><b data-count="8.9" data-decimals="1" data-suffix=" s"></b><span>0 a 200 km/h</span><i class="spec-card__bar" style="--v:.8"></i></article>
+          <article class="spec-card" data-tilt="8"><b data-count="330" data-suffix=" km/h"></b><span>Velocidad máxima</span><i class="spec-card__bar" style="--v:.95"></i></article>
+          <article class="spec-card" data-tilt="8"><b data-count="650" data-suffix=" CV"></b><span>Potencia máxima</span><i class="spec-card__bar" style="--v:1"></i></article>
+          <article class="spec-card" data-tilt="8"><b data-count="800" data-suffix=" Nm"></b><span>Par máximo</span><i class="spec-card__bar" style="--v:.9"></i></article>
+          <article class="spec-card" data-tilt="8"><b data-count="1640" data-suffix=" kg"></b><span>Peso DIN</span><i class="spec-card__bar" style="--v:.6"></i></article>
+        </div>
+        <p class="demo-tag">Cifras orientativas, de demo</p>
+      </div>
+    </section>
+
+    <!-- ============ FAMILIA ============ -->
+    <section id="familia" class="section family" aria-labelledby="familia-title">
+      <div class="container">
+        <div class="family__head">
+          <div>
+            <p class="eyebrow"><span class="chapter__num">09</span>Gama</p>
+            <h2 class="display h-l" id="familia-title" data-reveal="rise">Un GT para<br>cada carretera.</h2>
+          </div>
+          <p class="lead" data-reveal="fade">Seis caracteres con la misma silueta. Del que llevas a diario al que pide circuito, pasando por el que cruza Europa de una tirada.</p>
+        </div>
+        <div class="family__grid" data-family></div>
+        <p class="demo-tag">Cifras orientativas · renders del estudio 3D</p>
+      </div>
+    </section>
+
+    <!-- ============ HISTORIA ============ -->
+    <section id="historia" class="history" aria-labelledby="historia-title">
+      <div class="history__pin">
+        <div class="container history__head">
+          <p class="eyebrow"><span class="chapter__num">10</span>Historia</p>
+          <h2 class="display h-l" id="historia-title">Del boceto<br>a la calle.</h2>
+        </div>
+        <div class="history__rail"><i class="history__progress"></i></div>
+        <ol class="history__track" data-history></ol>
+      </div>
+    </section>
+
+    <!-- ============ CENTROS ============ -->
+    <section id="concesionarios" class="section dealers" aria-labelledby="dealers-title">
+      <div class="container dealers__grid">
+        <div class="dealers__copy">
+          <p class="eyebrow"><span class="chapter__num">11</span>Centros <span class="demo-tag">ubicaciones de demo</span></p>
+          <h2 class="display h-l" id="dealers-title" data-reveal="rise">Siete centros.<br>Uno cerca.</h2>
+          <p class="lead" data-reveal="fade">Pulsa un centro y el mapa vuela hasta él, con las calles y los edificios reales en 3D.</p>
+          <ul class="dealers__list" data-dealers></ul>
+        </div>
+        <figure class="dmap" data-reveal="fade">
+          <div class="dmap__frame" data-dmap data-lenis-prevent data-cursor="drag:Arrastra · rueda para zoom" aria-label="Mapa de los centros de demo"></div>
+          <div class="dmap__bar">
+            <button class="chip" data-map-spain>Toda España</button>
+            <span class="dmap__name"><small>Seleccionado</small><b data-dealer-name></b></span>
+            <button class="btn btn--small" data-map-book data-label="Reservar prueba aquí"></button>
+          </div>
+          <figcaption class="dmap__credit">Mapa: OpenFreeMap · © OpenMapTiles · © colaboradores de OpenStreetMap</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ FINANCIACIÓN ============ -->
+    <section id="financiacion" class="section finance" aria-labelledby="finance-title">
+      <div class="container finance__grid">
+        <div>
+          <p class="eyebrow"><span class="chapter__num">12</span>Financiación <span class="demo-tag">simulador de demo</span></p>
+          <h2 class="display h-l" id="finance-title" data-reveal="rise">Haz números<br>sin compromiso.</h2>
+          <p class="lead" data-reveal="fade">El precio sale de tu configuración. Mueve la entrada y el plazo: la cuota se recalcula al momento.</p>
+        </div>
+        <div class="finance__card card-glass" data-finance data-reveal="fade">
+          <div class="finance__row"><span>Tu GT configurado</span><b data-fin-price>278.000 €</b></div>
+          <label class="finance__slider"><span>Entrada <b data-fin-down-label>30 %</b></span>
+            <input type="range" min="10" max="60" step="5" value="30" data-fin-down aria-label="Porcentaje de entrada"></label>
+          <fieldset class="finance__terms"><legend>Plazo</legend><div class="chips" data-fin-terms></div></fieldset>
+          <div class="finance__result">
+            <svg class="finance__ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="finance__ring-bg"/><circle cx="60" cy="60" r="52" class="finance__ring-fill" data-fin-ring/></svg>
+            <div><span class="finance__label">Cuota mensual</span><b class="finance__fee" data-fin-fee>0 €</b><small data-fin-detail></small></div>
+          </div>
+          <button class="btn" data-fin-cta data-magnetic data-label="Solicitar estudio"></button>
+          <p class="finance__legal">TIN 5,9 % de demo. Ejemplo sin valor contractual: no se envía ningún dato.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRUEBA ============ -->
+    <section id="prueba" class="section booking" aria-labelledby="prueba-title">
+      <div class="container booking__grid">
+        <div>
+          <p class="eyebrow"><span class="chapter__num">13</span>Prueba de conducción</p>
+          <h2 class="display h-l" id="prueba-title" data-reveal="rise">Pruébalo<br>de verdad.</h2>
+          <p class="lead" data-reveal="fade">Elige centro, día y hora. Cuarenta y cinco minutos por carretera con un asesor que conoce cada botón. Sin formularios eternos.</p>
+        </div>
+        <div class="booking__card card-glass" data-reveal="fade">
+          <p class="booking__dealer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg><span>Te atiende</span><b data-booking-dealer></b></p>
+          <fieldset class="booking__group"><legend>1 · Centro</legend><div class="chips" data-booking="centro"></div></fieldset>
+          <fieldset class="booking__group"><legend>2 · Día <span class="demo-tag">fechas de demo</span></legend><div class="chips chips--days" data-booking="dia"></div></fieldset>
+          <fieldset class="booking__group"><legend>3 · Hora</legend><div class="chips" data-booking="hora"></div></fieldset>
+          <div class="booking__summary"><span data-booking-summary></span>
+            <button class="btn" data-booking-submit data-magnetic data-label="Reservar prueba">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OPINIONES ============ -->
+    <section id="opiniones" class="section reviews" aria-labelledby="opiniones-title">
+      <div class="container">
+        <div class="reviews__head">
+          <div>
+            <p class="eyebrow"><span class="chapter__num">14</span>Opiniones <span class="demo-tag">de ejemplo</span></p>
+            <h2 class="display h-l" id="opiniones-title" data-reveal="rise">Lo que pasa<br>después del clic.</h2>
+          </div>
+          <p class="reviews__score" data-reveal="fade"><b>4,8</b><span class="stars" aria-label="4,8 sobre 5"><i></i><i></i><i></i><i></i><i style="--f:.8"></i></span><small>Media de demo · 312 opiniones de ejemplo</small></p>
+        </div>
+        <div class="reviews__grid" data-reveal="stagger">
+          <figure class="review" data-tilt="6">
+            <p class="review__kind">Prueba de conducción · Madrid</p>
+            <span class="stars" aria-label="5 sobre 5"><i></i><i></i><i></i><i></i><i></i></span>
+            <blockquote>«Cuarenta minutos por la sierra con un asesor que no me metió prisa en ningún momento. Volví sin firmar nada y nadie me llamó después para presionar.»</blockquote>
+            <figcaption><b>Carlos P.</b><span>Opinión de ejemplo</span></figcaption>
+          </figure>
+          <figure class="review" data-tilt="6">
+            <p class="review__kind">Entrega · Valencia</p>
+            <span class="stars" aria-label="5 sobre 5"><i></i><i></i><i></i><i></i><i></i></span>
+            <blockquote>«Lo configuré en casa y llevé el código. En el centro fuimos al grano: mismo coche, mismo precio. La entrega fue en un box con luz de estudio; mis hijos aún lo cuentan.»</blockquote>
+            <figcaption><b>Elena V.</b><span>Opinión de ejemplo</span></figcaption>
+          </figure>
+          <figure class="review" data-tilt="6">
+            <p class="review__kind">Taller y posventa · Badajoz</p>
+            <span class="stars" aria-label="4 sobre 5"><i></i><i></i><i></i><i></i><i style="--f:0"></i></span>
+            <blockquote>«Revisión de los 30.000 km. Me mandaron fotos del coche en el elevador y el presupuesto antes de tocar nada. Tardaron un día más de lo previsto, pero me lo devolvieron lavado.»</blockquote>
+            <figcaption><b>Manuel R.</b><span>Opinión de ejemplo</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="section faq-sec" aria-labelledby="faq-title">
+      <div class="container faq-sec__grid">
+        <div>
+          <p class="eyebrow"><span class="chapter__num">15</span>Preguntas</p>
+          <h2 class="display h-l" id="faq-title" data-reveal="rise">Antes de<br>arrancar.</h2>
+        </div>
+        <div class="faq">
+          <div class="faq__item"><button class="faq__q">¿Puedo comprar el coche desde esta web?</button><div class="faq__a"><div>No. Es un concepto de diseño de necesitounaapp.es y no vende nada. Cualquier botón de compra o reserva abre un aviso de demo y no se guarda ningún dato.</div></div></div>
+          <div class="faq__item"><button class="faq__q">¿Los precios y las cifras son reales?</button><div class="faq__a"><div>No. El coche y la marca son inventados, y sus prestaciones, precios, centros y opiniones son de demo.</div></div></div>
+          <div class="faq__item"><button class="faq__q">¿El sonido del motor es una grabación?</button><div class="faq__a"><div>Sí, todo son grabaciones reales, sin sintetizar nada. El arranque, el ralentí, los golpes de gas y el apagado son de un deportivo real de seis cilindros. La salida del Launch Control es una aceleración a fondo real con sus cambios de marcha, y el marcador cambia de marcha justo cuando se oye.</div></div></div>
+          <div class="faq__item"><button class="faq__q">¿Se abren las puertas de verdad?</button><div class="faq__a"><div>Sí. El modelo 3D trae las puertas como piezas separadas y la bisagra se calcula a partir del propio modelo, así que giran sobre su eje real.</div></div></div>
+          <div class="faq__item"><button class="faq__q">¿Las imágenes de la gama y la historia son fotos?</button><div class="faq__a"><div>No: son renders sacados del propio estudio 3D de la web, con el mismo coche y las mismas luces que ves arriba.</div></div></div>
+          <div class="faq__item"><button class="faq__q">¿Funciona en el móvil?</button><div class="faq__a"><div>Sí. La calidad gráfica se ajusta sola a tu dispositivo y todo se controla con gestos: arrastrar para girar, tocar para elegir y mantener para acelerar.</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="section contact" aria-labelledby="contacto-title">
+      <div class="container contact__grid">
+        <div>
+          <p class="eyebrow"><span class="chapter__num">16</span>Contacto</p>
+          <h2 class="display h-l" id="contacto-title" data-reveal="rise">Hablemos<br>de motores.</h2>
+        </div>
+        <ul class="contact__list" data-reveal="stagger">
+          <li><span>Ventas</span><b>Lunes a sábado · 10:00-20:00</b><small>Teléfono y dirección de demo</small></li>
+          <li><span>Taller</span><b>Lunes a viernes · 8:00-19:00</b><small>Cita previa en cualquier centro · demo</small></li>
+          <li><span>Asistencia</span><b>24 horas, 365 días</b><small>Servicio de ejemplo</small></li>
+        </ul>
+        <div class="contact__actions">
+          <button class="btn" data-demo data-demo-title="Llamada de demo" data-demo-text="Aquí no hay concesionario al otro lado: es un concepto de necesitounaapp.es. ¿Quieres una web así para tu negocio? Escríbenos." data-magnetic data-label="Llamar al centro"></button>
+          <button class="btn btn--ghost" data-demo data-demo-title="Mensaje de demo" data-demo-text="Este formulario no existe a propósito: no recogemos datos. Si quieres una web así para tu negocio, escríbenos." data-magnetic data-label="Escribir un mensaje"></button>
+        </div>
+      </div>
+    </section>
+
+    <div id="closing-slot"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <a href="#inicio" class="wordmark wordmark--footer" aria-label="Volver al inicio"><span class="wordmark__text">TU MARCA</span></a>
+        <p class="muted footer__claim">Concepto de configurador 3D. Estudio virtual, luz de verdad.</p>
+        <div class="footer__socials"></div>
+      </div>
+      <div><h5>Explora</h5><ul><li><a class="link-u" href="#configurador">Configurador</a></li><li><a class="link-u" href="#motor">Motor</a></li><li><a class="link-u" href="#interior">Interior</a></li><li><a class="link-u" href="#salida">Launch Control</a></li><li><a class="link-u" href="#familia">Gama</a></li><li><a class="link-u" href="#historia">Historia</a></li></ul></div>
+      <div><h5>Servicios</h5><ul><li><a class="link-u" href="#prueba">Prueba de conducción</a></li><li><a class="link-u" href="#concesionarios">Centros</a></li><li><a class="link-u" href="#financiacion">Financiación</a></li><li><button class="link-u" data-demo>Posventa</button></li></ul></div>
+      <div><h5>Créditos</h5><ul class="footer__credits">
+        <li>Modelo 3D <a class="link-u" href="https://sketchfab.com/3d-models/820a13c4831c41959ce75e6c2014e882" target="_blank" rel="noopener">«Generic Sport Coupé Car»</a> de Márcio Meireles (Sketchfab), CC BY 4.0, adaptado: materiales, compresión y bisagras</li>
+        <li>Renders de la gama y de la historia: estudio 3D propio</li>
+        <li>HDRI de estudio y hormigón: Poly Haven, CC0</li>
+        <li>Mapa: OpenFreeMap, © OpenMapTiles, © colaboradores de OpenStreetMap (ODbL)</li>
+        <li>Sonido del motor: grabación de jerry.berumen (Freesound, CC BY 4.0) · salida a fondo: «Race Car» de u_xg7ssi08yr (Pixabay, licencia de contenido de Pixabay)</li>
+      </ul></div>
+    </div>
+    <div class="footer__legal">
+      <div class="footer__legal-text"></div>
+      <span>© 2026 · Concepto · <a class="link-u" href="https://necesitounaapp.es" target="_blank" rel="noopener">necesitounaapp.es</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<!-- © 2026 necesitounaapp.es · Todos los derechos reservados. Diseño, código y contenido propio protegidos por la Ley de Propiedad Intelectual: queda prohibida su copia, reproducción o reutilización total o parcial sin autorización escrita. -->
+<html lang="es">
+<head>
+  <meta name="author" content="necesitounaapp.es">
+  <meta name="copyright" content="© 2026 necesitounaapp.es · Todos los derechos reservados">
+  <meta name="rights" content="© 2026 necesitounaapp.es · Todos los derechos reservados. Diseño, código y contenido propio protegidos por la Ley de Propiedad Intelectual: queda prohibida su copia, reproducción o reutilización total o parcial sin autorización escrita.">
+  <script>(()=>{const s=document.createElement('style');s.textContent='body{-webkit-user-select:none;user-select:none}input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:text}img,canvas,video{-webkit-user-drag:none}.nua-legal{margin-top:12px;font-size:12px;opacity:.6;line-height:1.5}';document.head.append(s);const no=e=>e.preventDefault();addEventListener('contextmenu',no);addEventListener('dragstart',e=>{if(e.target.closest?.('img,canvas,video,a'))no(e)});addEventListener('copy',e=>{if(!e.target.closest?.('input,textarea'))no(e)});addEventListener('keydown',e=>{const k=e.key.toLowerCase(),c=e.ctrlKey||e.metaKey;if(e.key==='F12'||(c&&['u','s','p'].includes(k))||(c&&e.shiftKey&&['i','j','c'].includes(k))||(e.metaKey&&e.altKey&&['i','j','c','u'].includes(k)))no(e)},true);addEventListener('DOMContentLoaded',()=>{const f=document.querySelector('.footer__legal');if(f){const p=document.createElement('p');p.className='nua-legal';p.textContent="© 2026 necesitounaapp.es · Todos los derechos reservados. Diseño, código y contenido propio protegidos por la Ley de Propiedad Intelectual: queda prohibida su copia, reproducción o reutilización total o parcial sin autorización escrita.";f.append(p)}});console.log('%c© 2026 necesitounaapp.es · Todos los derechos reservados','font:600 13px sans-serif')})()</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tu Bodega · Del barro rojo a tu copa — concepto de necesitounaapp.es</title>
+  <meta name="description" content="Concepto de web para una bodega de Tierra de Barros (Extremadura) creado por necesitounaapp.es: nueve metros bajo la viña, de la cepa a la copa.">
+  <meta name="theme-color" content="#0f0809">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230f0809'/%3E%3Cpath d='M10 8h12c0 7-2 10-6 11-4-1-6-4-6-11z' fill='%23b8434f'/%3E%3Cpath d='M16 19v6M12 26h8' stroke='%23f5ead9' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="/assets/04-bodega/photos/hero-tierra-de-barros.jpg">
+  <script type="module" crossorigin src="/assets/04-bodega-index-DW-remPR.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-Dl_DZoUm.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-cpU6L1Nz.js">
+  <link rel="modulepreload" crossorigin href="/assets/js-tLmJC0nA.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-SVwhoXpI.js">
+  <link rel="stylesheet" crossorigin href="/assets/vendor-C5f2D8mp.css">
+  <link rel="stylesheet" crossorigin href="/assets/js-BgfmviAt.css">
+  <link rel="stylesheet" crossorigin href="/assets/04-bodega-index-oJAOrwAq.css">
+  <link rel="stylesheet" crossorigin href="/assets/styles-DpkVL1WP.css">
+</head>
+<body>
+  <canvas id="scene" class="scene" aria-hidden="true"></canvas>
+  <div class="scene-veil" aria-hidden="true"></div>
+  <div class="callouts" id="callouts" aria-hidden="true"></div>
+
+  <header class="nav" aria-label="Navegación principal">
+    <a class="nav__brand" href="#inicio" data-cursor="Inicio" aria-label="Tu Bodega, ir al inicio" data-wordmark></a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a class="link-u" href="#bajo-tierra">La bodega</a>
+      <a class="link-u" href="#catalogo">Vinos</a>
+      <a class="link-u" href="#visitas">Enoturismo</a>
+      <a class="link-u" href="#club">Club</a>
+      <a class="link-u" href="#contacto">Contacto</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="cart-pill" id="cart-pill" data-cursor="Cesta" aria-label="Ver cesta (0 botellas)"><span class="cart-pill__icon" data-icon="cart"></span><span class="cart-pill__count">0</span></button>
+      <button class="menu-btn" id="menu-btn">Menú<span class="menu-btn__icon"><i></i><i></i></span></button>
+    </div>
+  </header>
+
+  <div class="hud" aria-hidden="true">
+    <span class="hud__n">01</span><span class="hud__label">La viña</span>
+    <span class="hud__sep"></span><span class="hud__meta" data-icon="depth"></span><span class="hud__depth">+0,0 m</span>
+    <span class="hud__meta" data-icon="thermo"></span><span class="hud__temp">19 °C</span>
+  </div>
+
+  <main>
+    <!-- ===================== PRÓLOGO FOTOGRÁFICO: LA VIÑA ===================== -->
+    <section class="hero-photo" id="inicio" aria-label="Tu Bodega, del barro rojo a tu copa">
+      <div class="hero-photo__media" aria-hidden="true">
+        <img src="/assets/04-bodega/photos/hero-tierra-de-barros.jpg" alt="" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-photo__light" aria-hidden="true"></div>
+      <div class="hero">
+        <p class="eyebrow hero__eyebrow">Bodega · Almendralejo · Tierra de Barros</p>
+        <h1 class="sr-only">Tu Bodega, del barro rojo a tu copa</h1>
+        <div class="hero__wordmark" data-wordmark data-easter aria-hidden="true"></div>
+        <p class="hero__tagline">Del barro rojo <em>a tu copa.</em></p>
+        <p class="hero__lead">Viñas viejas sobre arcilla roja y, nueve metros más abajo, una cava redonda donde el vino espera en silencio. Baja con nosotros.</p>
+        <div class="hero__ctas">
+          <a class="btn" href="#visitas" data-magnetic data-label="Reservar visita"></a>
+          <a class="btn btn--ghost" href="#catalogo" data-magnetic data-label="Ver los vinos"></a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span class="hero__scroll-line"></span>Haz scroll · bajamos nueve metros</div>
+      <p class="hero__coords" aria-hidden="true">38°41′ N · 6°24′ O<br>Viñedos de Tierra de Barros</p>
+    </section>
+
+    <section class="cluster" id="racimo" aria-labelledby="cluster-title">
+      <div class="cluster__stage" data-cursor="Contraluz">
+        <figure class="cluster__photo" aria-hidden="true">
+          <img src="/assets/04-bodega/photos/racimo-tempranillo.jpg" alt="" decoding="async">
+        </figure>
+        <div class="cluster__sun" aria-hidden="true"></div>
+        <ol class="cluster__notes" aria-label="Partes del racimo">
+          <li class="cluster__note" data-at="0.12" style="--x: 40%; --y: 22%"><b>Raspón</b><span>El racimo cuelga del sarmiento por su raspón. Lo cortamos a tijera, nunca a tirón.</span></li>
+          <li class="cluster__note" data-at="0.45" style="--x: 56%; --y: 48%"><b>Pruina</b><span>La capa mate que cubre la piel. Protege la uva y guarda las levaduras de la viña.</span></li>
+          <li class="cluster__note" data-at="0.78" style="--x: 44%; --y: 70%"><b>Bayas desiguales</b><span>Cada grano madura a su ritmo. Por eso probamos la uva antes de vendimiar cada parcela.</span></li>
+        </ol>
+        <article class="story cluster__story">
+          <span class="story__n">02</span>
+          <p class="eyebrow">Tempranillo · Septiembre</p>
+          <h2 class="display story__title" id="cluster-title" data-reveal="words">Un racimo <em>que no se fuerza.</em></h2>
+          <p class="story__text">Cepas en vaso de más de cuarenta años, sin riego y a pleno sol. Poca uva por planta y mucha concentración. Mueve el ratón: así le entra la luz de la tarde.</p>
+          <figure class="cluster__inset">
+            <img src="/assets/04-bodega/photos/racimo-pruina.jpg" alt="Macro de uvas Tempranillo con pruina" loading="lazy" decoding="async">
+            <figcaption>Pruina a 1:1</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="harvest" id="vendimia" aria-labelledby="harvest-title">
+      <div class="container">
+        <header class="section-head section-head--row">
+          <div>
+            <p class="eyebrow">03 · Vendimia a mano</p>
+            <h2 class="display h-xl" id="harvest-title" data-reveal="rise">Caja a caja, <em>racimo a racimo.</em></h2>
+          </div>
+          <p class="lead">Empezamos de madrugada, con la uva fresca. Cajas pequeñas para que el peso no aplaste el grano y menos de una hora entre la cepa y la mesa de selección.</p>
+        </header>
+        <div class="harvest__grid">
+          <figure class="photo photo--a" data-parallax="0.08"><img src="/assets/04-bodega/photos/vendimia-cajas.jpg" alt="Cajas de madera llenas de uva tinta sobre la tierra seca de un viñedo en vaso" loading="lazy" decoding="async"><figcaption>Cajas de madera, llenas hasta el borde</figcaption></figure>
+          <figure class="photo photo--b" data-parallax="-0.06"><img src="/assets/04-bodega/photos/vendimia-vaso.jpg" alt="Viñedo en vaso sobre tierra roja con un almendro en medio" loading="lazy" decoding="async"><figcaption>Cepas en vaso sobre el barro</figcaption></figure>
+          <figure class="photo photo--c" data-parallax="0.04"><img src="/assets/04-bodega/photos/vendimia-hileras.jpg" alt="Hileras de viñedo durante la vendimia" loading="lazy" decoding="async"><figcaption>Hilera a hilera, parcela a parcela</figcaption></figure>
+          <ul class="harvest__facts">
+            <li><b data-count="15" data-suffix=" kg"></b><span>por caja, como máximo</span></li>
+            <li><b data-count="55" data-suffix=" min"></b><span>de la cepa a la mesa de selección <i class="demo-tag">demo</i></span></li>
+            <li><b data-count="4" data-suffix=":30"></b><span>empieza la jornada en agosto</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DESCENSO 3D: LA MAQUETA ===================== -->
+    <section class="journey" id="journey" aria-label="Nueve metros bajo la viña">
+      <div class="chapter" id="bajo-tierra" data-shot="maqueta">
+        <article class="story">
+          <span class="story__n">04</span>
+          <p class="eyebrow">Sección A–A′ · La bodega por dentro</p>
+          <h2 class="display story__title" data-reveal="words">Nueve metros <em>bajo la viña.</em></h2>
+          <p class="story__text">Hemos cortado la bodega como una maqueta para que la veas entera: arriba, las cepas; en medio, el barro y la caliza; abajo, la cava redonda donde duerme el vino.</p>
+        </article>
+      </div>
+
+      <div class="chapter chapter--right" id="estratos" data-shot="estratos">
+        <article class="story">
+          <span class="story__n">05</span>
+          <p class="eyebrow">El suelo · Barros</p>
+          <h2 class="display story__title" data-reveal="words">Las raíces <em>bajan a por agua.</em></h2>
+          <p class="story__text">La arcilla roja guarda la lluvia del invierno y la caliza la va soltando en verano. Por eso aquí la viña aguanta sin riego: sus raíces bajan más de tres metros.</p>
+          <ul class="story__facts">
+            <li><b data-count="3.4" data-decimals="1" data-suffix=" m"></b><span>de barro y caliche</span></li>
+            <li><b data-count="4" data-suffix=" m"></b><span>bajan las raíces viejas <i class="demo-tag">orientativo</i></span></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="spacer" data-shot="sube" aria-hidden="true"></div>
+
+      <div class="chapter" id="oculo" data-shot="cenital">
+        <article class="story">
+          <span class="story__n">06</span>
+          <p class="eyebrow">El óculo · Vista cenital</p>
+          <h2 class="display story__title" data-reveal="words">Una ventana <em>entre las cepas.</em></h2>
+          <p class="story__text">Un brocal de piedra con su reja de forja. Es la única luz natural que llega a la cava: cae nueve metros y se posa sobre la mesa de cata.</p>
+        </article>
+      </div>
+
+      <div class="spacer spacer--tall" data-shot="pozo" aria-hidden="true"></div>
+
+      <div class="chapter chapter--right" id="cupula" data-shot="cupula">
+        <article class="story">
+          <span class="story__n">07</span>
+          <p class="eyebrow">Cava · 14 °C · 78 % de humedad</p>
+          <h2 class="display story__title" data-reveal="words">Aquí abajo <em>no hay estaciones.</em></h2>
+          <p class="story__text">Cúpula de ladrillo macizo con ocho nervios de piedra. La tierra hace de aislante: la temperatura apenas se mueve un grado en todo el año.</p>
+          <ul class="story__facts">
+            <li><b data-count="14" data-suffix=" °C"></b><span>todo el año</span></li>
+            <li><b data-count="9" data-suffix=" m"></b><span>bajo la superficie</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="chapter" id="crianza" data-shot="rotonda">
+        <article class="story">
+          <span class="story__n">08</span>
+          <p class="eyebrow">Crianza · Roble</p>
+          <h2 class="display story__title" data-reveal="words">Barricas <em>en círculo.</em></h2>
+          <p class="story__text">Roble francés y americano de tostado medio, a dos alturas alrededor de la mesa. Cada tapa lleva el sello a fuego de la casa y la tiza con la variedad y el lote.</p>
+        </article>
+      </div>
+
+      <div class="spacer" data-shot="barricas" aria-hidden="true"></div>
+
+      <div class="chapter chapter--right" id="botella" data-shot="botella">
+        <article class="story">
+          <span class="story__n">09</span>
+          <p class="eyebrow">La etiqueta</p>
+          <h2 class="display story__title" data-reveal="words">Cada botella cuenta <em>de dónde viene.</em></h2>
+          <p class="story__text">Diseñamos etiquetas que se reconocen desde el otro lado de la tienda. La de esta demo se dibuja en tiempo real, con la tinta y el papel de cada vino.</p>
+        </article>
+      </div>
+
+      <div class="spacer" data-shot="vertido" aria-hidden="true"></div>
+
+      <div class="chapter chapter--copa" id="copa" data-shot="copa">
+        <div class="selector" data-cursor="drag:Gira">
+          <div class="selector__head">
+            <p class="eyebrow">10 · Elige tu vino</p>
+            <h2 class="display selector__title">Y por fin, <em>la copa.</em></h2>
+            <p class="selector__hint">Mueve el ratón: haz girar la copa sobre la mesa.</p>
+          </div>
+          <div class="selector__list" role="tablist" aria-label="Vinos de demo" id="wine-list"></div>
+          <aside class="note" id="wine-note" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROCESO ===================== -->
+    <section class="section process" id="proceso" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Proceso</p>
+          <h2 class="display h-xl" id="process-title" data-reveal="rise">Cinco pasos, <em>ningún atajo.</em></h2>
+          <p class="lead">Del racimo a la botella en nuestra propia casa. Esto es lo que pasa en medio.</p>
+        </header>
+        <ol class="process__steps" id="process-steps"></ol>
+      </div>
+    </section>
+
+    <!-- ===================== CATÁLOGO / TIENDA ===================== -->
+    <section class="section catalog" id="catalogo" aria-labelledby="catalog-title">
+      <div class="container">
+        <header class="section-head section-head--row">
+          <div>
+            <p class="eyebrow">Vinos y tienda <span class="demo-tag">precios de demo</span></p>
+            <h2 class="display h-xl" id="catalog-title" data-reveal="rise">Seis vinos, <em>una tierra.</em></h2>
+          </div>
+          <div class="catalog__filters" role="tablist" aria-label="Filtrar vinos" id="catalog-filters"></div>
+        </header>
+        <div class="catalog__grid" id="catalog-grid"></div>
+        <p class="catalog__note">Botellas fotografiadas en nuestro estudio 3D con la etiqueta de cada vino. Envío en 24–72 h en la península (en la tienda real). Contiene sulfitos.</p>
+      </div>
+    </section>
+
+    <!-- ===================== ENOTURISMO ===================== -->
+    <section class="section visits" id="visitas" aria-labelledby="visits-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Enoturismo</p>
+          <h2 class="display h-xl" id="visits-title" data-reveal="rise">Ven a <em>bajar con nosotros.</em></h2>
+          <p class="lead">Tres maneras de conocer la bodega. Elige experiencia, día y hora: el resto lo ponemos nosotros.</p>
+        </header>
+        <div class="experiences" id="experiences" data-reveal="stagger"></div>
+        <div class="booking" id="booking"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CLUB ===================== -->
+    <section class="section club" id="club" aria-labelledby="club-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">Club Tu Bodega <span class="demo-tag">de demo</span></p>
+          <h2 class="display h-xl" id="club-title" data-reveal="rise">La bodega, <em>en tu casa cada trimestre.</em></h2>
+          <p class="lead">Una caja con vinos elegidos por nuestro enólogo, notas de cata y acceso a las visitas privadas de la cava.</p>
+        </header>
+        <div class="club__plans" id="club-plans" data-reveal="stagger"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PREMIOS ===================== -->
+    <section class="section awards" id="premios" aria-labelledby="awards-title">
+      <div class="container">
+        <header class="section-head section-head--row">
+          <div>
+            <p class="eyebrow">Premios <span class="demo-tag">de demo</span></p>
+            <h2 class="display h-xl" id="awards-title" data-reveal="rise">Lo dicen <em>otros.</em></h2>
+          </div>
+          <p class="lead">Medallas y puntuaciones inventadas para este concepto: en la web real irían las de verdad, con su certamen y su año.</p>
+        </header>
+        <ul class="awards__list" id="awards" data-reveal="stagger"></ul>
+      </div>
+    </section>
+
+    <!-- ===================== HISTORIA ===================== -->
+    <section class="section history" id="historia" aria-labelledby="history-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">Historia <span class="demo-tag">línea temporal orientativa · de demo</span></p>
+          <h2 class="display h-xl" id="history-title" data-reveal="rise">Setenta vendimias <em>después.</em></h2>
+        </header>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CIFRAS, RESEÑAS Y PRENSA ===================== -->
+    <section class="section proof" id="cifras" aria-labelledby="proof-title">
+      <div class="container">
+        <h2 class="sr-only" id="proof-title">Cifras, reseñas y prensa</h2>
+        <div class="stats" id="stats"></div>
+        <p class="stats__note">Cifras de demo para el concepto.</p>
+        <div class="quotes" id="quotes" data-reveal="stagger"></div>
+        <div class="press" id="press"></div>
+      </div>
+    </section>
+
+    <!-- ===================== INSTAGRAM ===================== -->
+    <section class="section insta" id="instagram" aria-labelledby="insta-title">
+      <div class="container">
+        <header class="section-head section-head--row">
+          <div>
+            <p class="eyebrow">@tubodega <span class="demo-tag">perfil simulado</span></p>
+            <h2 class="display h-l" id="insta-title" data-reveal="rise">Lo que pasa <em>esta semana.</em></h2>
+          </div>
+          <button class="btn btn--ghost" data-magnetic data-label="Seguir en Instagram" data-demo data-demo-title="Instagram (demo)" data-demo-text="En la web real este botón abriría el perfil de la bodega. Este feed es simulado con fotos con licencia libre."></button>
+        </header>
+        <div class="insta__grid" id="insta-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <header>
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 class="display h-l" id="faq-title" data-reveal="rise">Antes de <em>venir.</em></h2>
+        </header>
+        <div class="faq" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO Y MAPA ===================== -->
+    <section class="section contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div>
+          <p class="eyebrow">Contacto · Cómo llegar</p>
+          <h2 class="display h-xl" id="contact-title" data-reveal="rise">Almendralejo <em>te espera.</em></h2>
+          <p class="lead">A 25 minutos de Mérida por la A-66 y a 45 de Badajoz por la EX-300. Aparcamiento propio entre viñas.</p>
+          <ul class="contact__list">
+            <li><span data-icon="pin"></span><div><b>Tu Bodega</b><small>Almendralejo · Badajoz · Extremadura <i class="demo-tag">ubicación orientativa</i></small></div></li>
+            <li><span data-icon="clock"></span><div><b>Martes a domingo</b><small>10:00–14:00 · 17:00–20:30 <i class="demo-tag">horario de demo</i></small></div></li>
+            <li><span data-icon="car"></span><div><b>Desde Mérida</b><small>A-66 dirección Sevilla, salida Almendralejo norte</small></div></li>
+          </ul>
+          <div class="contact__actions">
+            <button class="btn" data-magnetic data-label="Abrir ruta" data-demo data-demo-title="Cómo llegar (demo)" data-demo-text="En la web real este botón abriría la ruta en tu mapa. Esto es un concepto de necesitounaapp.es: ¿quieres una web así para tu bodega?"></button>
+            <button class="btn btn--ghost" data-magnetic data-label="Llamar" data-demo data-demo-title="Llamada de demo" data-demo-text="Aquí iría el teléfono de la bodega. En esta demo no se llama a nadie."></button>
+            <button class="btn btn--ghost" data-magnetic data-label="Escribir" data-demo data-demo-title="Mensaje de demo" data-demo-text="En la web real abriría un formulario o WhatsApp. En esta demo no se recoge ningún dato."></button>
+          </div>
+        </div>
+        <figure class="map" id="map" aria-label="Mapa de Tierra de Barros y Almendralejo"></figure>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER ===================== -->
+    <section class="section newsletter" id="newsletter" aria-labelledby="news-title">
+      <div class="container newsletter__box">
+        <div>
+          <p class="eyebrow">Carta de la bodega</p>
+          <h2 class="display h-l" id="news-title">Una carta <em>por vendimia.</em></h2>
+          <p class="lead">Fechas de la vendimia abierta, vinos nuevos antes que nadie y catas privadas. Cuatro correos al año, ni uno más.</p>
+        </div>
+        <form class="newsletter__form" data-demo-form>
+          <label class="sr-only" for="news-email">Correo electrónico</label>
+          <input id="news-email" type="text" placeholder="Tu correo (demo: no se guarda)" autocomplete="off">
+          <button class="btn" type="submit" data-magnetic data-label="Apuntarme"></button>
+        </form>
+      </div>
+    </section>
+
+    <div id="closing-slot"></div>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="footer__grid">
+      <div>
+        <a href="#inicio" class="footer__brand" data-wordmark aria-label="Tu Bodega, volver arriba"></a>
+        <p class="muted footer__claim">Del barro rojo a tu copa. Vinos de Tierra de Barros, Ribera del Guadiana.</p>
+        <div id="footer-socials"></div>
+      </div>
+      <div><h5>Bodega</h5><ul><li><a class="link-u" href="#bajo-tierra">La cava</a></li><li><a class="link-u" href="#proceso">Proceso</a></li><li><a class="link-u" href="#premios">Premios</a></li><li><a class="link-u" href="#historia">Historia</a></li></ul></div>
+      <div><h5>Visítanos</h5><ul><li><a class="link-u" href="#visitas">Enoturismo</a></li><li><a class="link-u" href="#catalogo">Tienda</a></li><li><a class="link-u" href="#club">Club de vinos</a></li><li><a class="link-u" href="#contacto">Contacto</a></li></ul></div>
+      <div><h5>Legal</h5><ul><li><a class="link-u" href="#" data-demo data-demo-title="Aviso legal (demo)">Aviso legal</a></li><li><a class="link-u" href="#" data-demo data-demo-title="Privacidad (demo)" data-demo-text="Esta demo no recoge datos personales de ningún tipo.">Privacidad</a></li><li><a class="link-u" href="#" data-demo data-demo-title="Cookies (demo)" data-demo-text="Esta demo no usa cookies de seguimiento.">Cookies</a></li></ul></div>
+    </div>
+    <div class="footer__legal">
+      <div id="footer-legal"></div>
+      <p class="footer__drink">Bebe con moderación. Prohibida la venta de alcohol a menores de 18 años.</p>
+      <p class="footer__credits" id="photo-credits"></p>
+    </div>
+  </footer>
+
+</body>
+</html>
